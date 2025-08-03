@@ -1,0 +1,34 @@
+# Ignore Python virtual environment
+venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test, cache, and coverage
+.cache/
+*.cover
+coverage.*
+htmlcov/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# PyInstaller
+*.spec
+dist/
+build/
+
+# MyPy
+.mypy_cache/
+
+# VSCode settings
+.vscode/
+
+# IDEs
+.idea/
+
+# Environment files
+.env
+.env.*
