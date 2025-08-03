@@ -1,5 +1,5 @@
 from fastapi import FastAPI, Query, Path, Body, HTTPException
-from models.todoModels import CreateTodo, Todo, TodoUpdate, Priority
+from app.models.todoModels import CreateTodo, Todo, TodoUpdate, Priority
 from typing import List
     
 todos: List[Todo] = [
